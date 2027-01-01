@@ -72,7 +72,7 @@ ScrapingRabbit is a read-only web scraping API: ready-made GET endpoints that re
 
 Everything profiled for ScrapingRabbit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scrapingrabbit-com/](https://apis.io/providers/scrapingrabbit-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (42)
+### APIs (52)
 
 - [ScrapingRabbit Account API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-account-api/) — Account and onboarding endpoints of the ScrapingRabbit API: GET /account/credits returns the key's remaining credit balance, and POST /signup with POST…
 - [ScrapingRabbit Airbnb API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-airbnb-api/) — Read-only GET endpoints (3 operations) that return JSON scraped from public Airbnb pages; the data comes from Airbnb, a third-party site, not…
@@ -115,7 +115,17 @@ Everything profiled for ScrapingRabbit is published on APIs.io rather than in th
 - [ScrapingRabbit Yahoo Finance API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-yahoo-finance-api/) — Read-only GET endpoints (3 operations) that return JSON scraped from public Yahoo Finance pages; the data comes from Yahoo Finance, a third-party site, not…
 - [ScrapingRabbit Yelp API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-yelp-api/) — Read-only GET endpoints (3 operations) that return JSON scraped from public Yelp pages; the data comes from Yelp, a third-party site, not ScrapingRabbit,…
 - [ScrapingRabbit YouTube API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-youtube-api/) — Read-only GET endpoints (21 operations) that return JSON scraped from public YouTube pages; the data comes from YouTube, a third-party site, not…
+- [ScrapingRabbit Bilibili API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-bilibili-api/) — The Bilibili API from ScrapingRabbit, for bilibili.
+- [ScrapingRabbit Dailymotion API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-dailymotion-api/) — The Dailymotion API from ScrapingRabbit, for dailymotion.
+- [ScrapingRabbit Deezer API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-deezer-api/) — The Deezer API from ScrapingRabbit, for deezer.
+- [ScrapingRabbit Kick API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-kick-api/) — The Kick API from ScrapingRabbit, for kick.
+- [ScrapingRabbit Search engines API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-search-engines-api/) — The Search engines API from ScrapingRabbit, for search engines.
+- [ScrapingRabbit Social profiles API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-social-profiles-api/) — The Social profiles API from ScrapingRabbit, for social profiles.
+- [ScrapingRabbit Wayback Machine API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-wayback-machine-api/) — The Wayback Machine API from ScrapingRabbit, for wayback machine.
+- [ScrapingRabbit Web scraping API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-web-scraping-api/) — The Web scraping API from ScrapingRabbit, for web scraping.
+- [ScrapingRabbit Wikipedia API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-wikipedia-api/) — The Wikipedia API from ScrapingRabbit, for wikipedia.
 - [ScrapingRabbit Linked In API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-linked-in-api/) — The Linked In API from ScrapingRabbit, for linked in.
+- [ScrapingRabbit Truthsocial API](https://apis.io/apis/scrapingrabbit-com/scrapingrabbit-com-truthsocial-api/) — The truthsocial API from ScrapingRabbit, for truthsocial.
 
 ### Published properties
 
@@ -126,6 +136,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Scrapingrabbit Com Webhooks](https://apis.io/asyncapis/scrapingrabbit-com/scrapingrabbit-com-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [ScrapingRabbit MCP server](https://apis.io/servers/scrapingrabbit-com/scrapingrabbit-mcp-server/)
 
 #### Agentic access (1)
 
@@ -157,12 +173,13 @@ Spectral rulesets for the provider's contracts.
 
 - [ScrapingRabbit API Rules](https://apis.io/rules/scrapingrabbit-com/scrapingrabbit-com-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [ScrapingRabbit Authentication](https://apis.io/security/scrapingrabbit-com/scrapingrabbit-com-authentication/)
 - [ScrapingRabbit Domain Security](https://apis.io/security/scrapingrabbit-com/scrapingrabbit-com-domain-security/)
+- [ScrapingRabbit Trust Center](https://apis.io/security/scrapingrabbit-com/scrapingrabbit-com-trust-center/)
 - [ScrapingRabbit Vulnerability Disclosure](https://apis.io/security/scrapingrabbit-com/scrapingrabbit-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
@@ -197,23 +214,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 75.7** — exemplar · rubric 0.30.0 · scored 2026-12-24
+**Kin Score 73.4** — exemplar · rubric 0.47.0 · scored 2027-01-01
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 69.0 |
-| Contract governance | 79.1 |
-| Operational transparency | 75.7 |
-| Developer ergonomics | 85.0 |
-| Access clarity | 59.1 |
+| Discoverability | 88.3 |
+| Contract quality | 72.0 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 86.0 |
+| Access clarity | 68.1 |
 
-**Agent readiness 53.9** — agent-ready (gated down from agent-native)
+**Agent readiness 55.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -222,24 +239,39 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | verified |
-| Agent Skills | unknown |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | documented (partial credit) |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | mostly (partial credit) |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | listed |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | partial |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 39.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scrapingrabbit-com/](https://apis.io/providers/scrapingrabbit-com/).
 
